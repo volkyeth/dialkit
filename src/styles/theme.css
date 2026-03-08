@@ -158,6 +158,20 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+/* Drag handle cursor in popover mode */
+.dialkit-panel[data-mode="popover"] .dialkit-panel-header {
+  cursor: grab;
+  touch-action: none;
+}
+
+.dialkit-panel[data-dragging="true"] {
+  cursor: grabbing;
+}
+
+.dialkit-panel[data-dragging="true"] * {
+  cursor: grabbing !important;
+}
+
 .dialkit-folder-header {
   cursor: pointer;
   user-select: none;
